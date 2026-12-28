@@ -1,0 +1,14 @@
+{
+  "name": "cognitive-fusion",
+  "owner": {
+    "name": "Dee Jared Johnson",
+    "email": "djj@cognitivefusion.systems"
+  },
+  "plugins": [
+    {
+      "name": "cognitive-fusion-free-checks",
+      "source": "./",
+      "description": "Fourteen free AI governance self-checks as agent skills."
+    }
+  ]
+}

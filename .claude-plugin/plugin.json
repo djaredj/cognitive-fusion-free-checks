@@ -1,0 +1,19 @@
+{
+  "name": "cognitive-fusion-free-checks",
+  "version": "1.0.0",
+  "description": "Fourteen free AI governance self-checks (Green/Amber/Red) as agent skills, from Cognitive Fusion.",
+  "author": {
+    "name": "Dee Jared Johnson",
+    "email": "djj@cognitivefusion.systems",
+    "url": "https://cognitivefusion.systems"
+  },
+  "homepage": "https://cognitivefusion.systems/kits/",
+  "license": "CC-BY-NC-ND-4.0",
+  "keywords": [
+    "ai-governance",
+    "compliance",
+    "agents",
+    "risk",
+    "checklist"
+  ]
+}
