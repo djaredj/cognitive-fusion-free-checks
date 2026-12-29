@@ -12,9 +12,9 @@ SR 26-2 replaced SR 11-7 and put generative and agentic AI outside the scope of 
 
 Eight questions for your CRO, model risk lead or chief compliance officer.
 
-**Why it matters.** The April 17, 2026 interagency guidance says generative and agentic AI models are novel and rapidly evolving and not within its scope, and the agencies plan a request for information on banks' use of AI.
+**Why it matters.** The April 17, 2026 interagency guidance says generative and agentic AI models are novel and rapidly evolving and not within its scope, and the agencies said they plan a request for information on banks' use of AI; none had been published as of late December 2026. On November 4, 2026 the OCC gave its examiners a framework for reviewing these tools (Bulletin 2026-54): not new requirements, but reviews tailored to each use case's consequences, how much agency it is given and how much human oversight it has.
 
-_Sources: OCC Bulletin 2026-13 and News Release 2026-29 (primary)._
+_Sources: OCC Bulletin 2026-13, News Release 2026-29 and Bulletin 2026-54 (primary)._
 
 ## How to run this check
 
@@ -67,9 +67,9 @@ A short quarterly view: tools, owners, issues.
 
 **Scoring:** Green: yes. Amber: ad hoc. Red: no.
 
-### 8. Are you ready to respond to the agencies' AI request for information?
+### 8. Could you walk an examiner through your highest-consequence AI use today?
 
-A view of what you run and how you govern it, ready when comments open.
+For each one: what it can do on its own, who oversees it, and what control applies. Examiners are already asking, and the same view answers the planned request for information when comments open.
 
 **Scoring:** Green: ready. Amber: partial. Red: not started.
 

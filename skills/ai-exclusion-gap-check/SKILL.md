@@ -12,9 +12,9 @@ Insurers can now attach standard generative-AI exclusions at renewal. The person
 
 Answer each question with your broker's help. It produces questions for your broker and counsel, not a coverage opinion.
 
-**Why it matters.** ISO endorsement CG 40 47 01 26 excludes bodily injury, property damage and personal and advertising injury arising out of generative AI under the CGL. It became available for carriers to attach in January 2026, and by mid-2026 a review of state filings counted 2,369 generative-AI exclusion records in force across 49 states. W.R. Berkley's form PC 51380 goes further on D&O, E&O and fiduciary lines.
+**Why it matters.** ISO endorsement CG 40 47 01 26 excludes bodily injury, property damage and personal and advertising injury arising out of generative AI under the CGL. It became available for carriers to attach in January 2026, and a review of state filings through July 31, 2026 counted 4,078 generative-AI exclusion adoptions filed across 49 states and DC, 2,369 of them already in force. Narrower ISO forms (CG 40 48 for advertising injury, CG 35 08 for completed operations) followed the same path. W.R. Berkley's form PC 51380 goes further on D&O, E&O and fiduciary lines.
 
-_Sources: Gallagher (AJG) on CG 40 47 01 26; Insurance Business, Sep 16, 2026 (state-filing review, reported); Insurance Business and National Law Review on Berkley PC 51380._
+_Sources: Gallagher (AJG) on CG 40 47 01 26; Insurance Business, Sep 16, 2026, and Trades Coverage filing review (reported); Insurance Business and National Law Review on Berkley PC 51380._
 
 ## How to run this check
 

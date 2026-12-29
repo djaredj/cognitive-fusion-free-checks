@@ -12,9 +12,9 @@ Business continuity plans cover data centers, networks and suppliers. They rarel
 
 Eight questions for whoever owns your AI features. Answer for workflows customers or staff rely on every day.
 
-**Why it matters.** OpenAI removed older GPT-5 and o3 snapshots from its API on December 11, 2026, and shut down its v1/prompts API and Evals on November 30, 2026. Its stated minimum notice for generally available API models is 6 months.
+**Why it matters.** OpenAI shut down six API model families, including gpt-5 and o3, on December 11, 2026, after a June 11 notice, and closed self-serve fine-tuning on December 15. Its legacy audio, realtime and transcription models are scheduled to go on January 20, 2027. Its stated minimum notice for generally available API models is 6 months.
 
-_Source: OpenAI API deprecations page and deprecation policy (primary). Other providers publish similar schedules._
+_Source: OpenAI API deprecations page and deprecation policy (primary), checked December 29, 2026. Other providers publish similar schedules._
 
 ## How to run this check
 
