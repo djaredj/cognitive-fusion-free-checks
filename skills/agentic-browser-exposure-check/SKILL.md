@@ -1,6 +1,6 @@
 ---
 name: agentic-browser-exposure-check
-description: "Free 8-question Green/Amber/Red self-check from Cognitive Fusion: Can a browser act inside your logged-in apps without anyone deciding it should? Use when the user asks about AI browsers or agentic browsers such as ChatGPT Atlas, Perplexity Comet or Edge Copilot Mode, and whether to allow, scope or block them. Runs the check with the user and writes a short findings report."
+description: "Free 8-question Green/Amber/Red self-check from Cognitive Fusion: Can a browser act inside your logged-in apps without anyone deciding it should? Use when the user asks about AI browsers, AI sidebars and agent modes in Chrome or Edge, AI browser extensions or desktop AI apps that browse, and whether to allow, scope or block them. Runs the check with the user and writes a short findings report."
 license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
 ---
 
@@ -8,13 +8,13 @@ license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
 
 *Can a browser act inside your logged-in apps without anyone deciding it should?*
 
-AI browsers and AI sidebars read what is on the screen and, increasingly, act: they fill forms, click through flows and complete tasks inside sessions where your staff are already signed in. Gartner's advice is to block them for now. Most companies haven't decided anything, which means users decided for them.
+AI in the browser now lives in four places: standalone AI browsers, the AI sidebars and agent modes built into mainstream browsers, AI browser extensions, and desktop AI apps with their own browser. Many read what is on the screen and some act: they fill forms, click through flows and complete tasks inside sessions where your staff are already signed in. Most companies haven't decided anything, which means users decided for them.
 
 Eight questions for your security or IT lead.
 
-**Why it matters.** Gartner told CISOs in December 2025 to block AI browsers until enterprise-ready versions are available, citing data sent to cloud back ends and prompt-injected agent actions. At the time, 27.7% of organizations already had at least one Atlas user.
+**Why it matters.** Gartner told CISOs in December 2025 to block AI browsers until enterprise-ready versions are available, citing data sent to cloud back ends and prompt-injected agent actions. The products have moved since: OpenAI retired its standalone ChatGPT Atlas browser on August 9, 2026 and moved its browser agent into the ChatGPT desktop app and a Chrome extension, so the exposure now sits in tools staff already use. A leftover Atlas install no longer receives security updates.
 
-_Sources: Gartner, "Cybersecurity Must Block AI Browsers for Now" (Dec 1, 2025); CSO Online (Dec 8, 2025)._
+_Sources: Gartner, "Cybersecurity Must Block AI Browsers for Now" (Dec 1, 2025); OpenAI Help Center and The Register (Jul 10, 2026) on the Atlas retirement._
 
 ## How to run this check
 
@@ -25,9 +25,9 @@ _Sources: Gartner, "Cybersecurity Must Block AI Browsers for Now" (Dec 1, 2025);
 
 ## Questions
 
-### 1. Do you know which AI browsers are installed on company devices?
+### 1. Do you know where AI can read or act in browsers on company devices?
 
-Check endpoint inventory for AI-first browsers and for AI extensions in mainstream browsers.
+Check endpoint inventory for AI-first browsers (including retired ones still installed), AI extensions in mainstream browsers, and desktop AI apps with an in-app browser.
 
 **Scoring:** Green: inventory current. Amber: partial. Red: unknown.
 
@@ -43,7 +43,7 @@ Email, CRM, finance, HR and admin consoles are the high-value targets for an age
 
 **Scoring:** Green: blocked or tested. Amber: unknown. Red: yes, unreviewed.
 
-### 4. Is there a written decision for each AI browser: block, pilot or allow?
+### 4. Is there a written decision for each AI browser, extension and app: block, pilot or allow?
 
 A decision with an owner and a review date, not an absence of one.
 
