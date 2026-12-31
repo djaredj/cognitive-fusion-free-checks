@@ -1,6 +1,6 @@
 # Cognitive Fusion™ free AI governance checks, as agent skills
 
-Fourteen free self-checks from [Cognitive Fusion](https://cognitivefusion.systems/kits/), packaged as [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Claude, Codex, Cursor and other compatible agents. Each one walks your agent and you through a short Green / Amber / Red check on one AI risk and writes a findings report. Nothing is changed in your systems.
+Fifteen free self-checks from [Cognitive Fusion](https://cognitivefusion.systems/kits/), packaged as [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Claude, Codex, Cursor and other compatible agents. Each one walks your agent and you through a short Green / Amber / Red check on one AI risk and writes a findings report. Nothing is changed in your systems.
 
 ## Install
 
@@ -24,6 +24,7 @@ Then ask your agent, for example: "run the orphaned agent sweep" or "check us fo
 | [Human-in-the-Loop Reality Check](skills/human-in-the-loop-reality-check/SKILL.md) | Three numbers that show whether your human reviewer counts | [Human Review Evidence Kit](https://payhip.com/b/ID0OT) $147 |
 | [The Model Sunset Check](skills/model-sunset-check/SKILL.md) | Which of your production prompts depend on a model with a shutdown date? | [Model Sunset Readiness Kit](https://payhip.com/b/RQt2E) $97 |
 | [The 9-Second Gate Check](skills/nine-second-gate-check/SKILL.md) | Can one AI agent delete production and the backups? | [9-Second Gate Kit](https://payhip.com/b/wGhTQ) $147 |
+| [Test Environment Exposure Check](skills/test-environment-exposure-check/SKILL.md) | Could one stolen employee login reach your crown jewels through a test environment? | Free check |
 | [Orphaned Agent Sweep](skills/orphaned-agent-sweep/SKILL.md) | What still runs under the names of people who left? | [Orphaned Agent Offboarding Kit](https://payhip.com/b/eiEr1) $147 |
 | [The Out-of-Scope AI Check](skills/out-of-scope-ai-check/SKILL.md) | Which of your AI tools fell out of your model inventory on April 17? | [Out-of-Scope AI Register Kit](https://payhip.com/b/minA4) $197 |
 | [The Synthetic Content Disclosure Check](skills/synthetic-content-disclosure-check/SKILL.md) | Do your AI-made images, video, audio and text carry the labels the EU now expects? | [Synthetic Content Disclosure Kit](https://payhip.com/b/7v6IC) $97 |
